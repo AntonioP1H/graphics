@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Graphics</title>
+    <meta name="description" content="The evolution of video game graphics, from the first games to modern titles.">
+    <meta name="theme-color" content="#1F3438">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -13,24 +15,24 @@
         <a href="sites/Quiz.html" target="_self">Quiz</a>
     </div>
 
-    <div class="transition transition-3 is-active"></div>
-    <img id="backgroundMain" src="images/the-evolution-of-video-game-graphics.png">
+    <div class="transition transition-3 is-active" aria-hidden="true"></div>
+    <img id="backgroundMain" src="images/the-evolution-of-video-game-graphics.png" alt="The evolution of video game graphics" fetchpriority="high">
 
- <div>
-    <div class="headerright"><h2 style="border-bottom: 5px solid black; ">Content</h2></div>
-    <ul style="font-size:2vw; padding-left: 15vh;">
-        <div class="pright">
-        <li style="cursor: pointer;"><a onclick="test1()";>The Beginning</a></li>
-        <li style="cursor: pointer; padding-top: 2vw;"><a onclick="test2()";>8 Bit Era</a></li>
-        <li style="cursor: pointer;padding-top: 2vw;"><a onclick="test3()";>16 Bit Era</a></li>
-        <li style="cursor: pointer;padding-top: 2vw;"><a onclick="test4()";>3D Graphics</a></li>
-        <li style="cursor: pointer;padding-top: 2vw;"><a onclick="test5()";>32-bit and 64-bit home consoles</a></li>
-        <li style="cursor: pointer;padding-top: 2vw;"><a onclick="test6()";>2000s</a></li>
-        <li style="cursor: pointer;padding-top: 2vw;"><a onclick="test7()";>2010s</a></li>
-        <li style="cursor: pointer;padding-top: 2vw;"><a onclick="test8()";>2020s</a></li>
-        <li style="cursor: pointer;padding-top: 2vw;"><a onclick="test9()";>The evolution of graphcis in Tekken</a></li></div>
-    </ul>
-</div>
+    <nav class="contents-nav" aria-label="Page contents">
+        <div class="headerright"><h2 style="border-bottom: 5px solid black;">Content</h2></div>
+        <ul>
+            <li><a href="#beginning">The Beginning</a></li>
+            <li><a href="#8bit">8 Bit Era</a></li>
+            <li><a href="#16bit">16 Bit Era</a></li>
+            <li><a href="#3Dgrap">3D Graphics</a></li>
+            <li><a href="#32bit">32-bit and 64-bit home consoles</a></li>
+            <li><a href="#2000s">2000s</a></li>
+            <li><a href="#2010s">2010s</a></li>
+            <li><a href="#2020s">2020s</a></li>
+            <li><a href="#tekkenev">The evolution of graphics in Tekken</a></li>
+        </ul>
+    </nav>
+
     <div class = "ccontainer" id="beginning" style="background-color: #28b548; margin-top: 0; margin-bottom: 0; padding-top: 0;">
         <div class = "textright">
             <div class = "headerright"> 
@@ -47,8 +49,8 @@
             </svg>
         </div>
         <div class ="imgright" style="z-index:2">
-            <a href="sites/AnalogComputer.html" target="_self" src="images/tennisfortwopc.jpg">
-                <img src="images/tennisfortwopc.jpg">
+            <a href="sites/AnalogComputer.html" target="_self" aria-label="Read about Tennis for Two">
+                <img src="images/tennisfortwopc.jpg" alt="Tennis for Two running on an oscilloscope" loading="lazy" decoding="async">
             </a>
         </div>
         <div class = "textright"style="z-index:2">
@@ -65,7 +67,7 @@
         </div>
     </div>
 
-    <div onclick="javascript:window.location.href='sites/PongSite.html'" style="background-color: black; z-index: 1; position: relative; padding-bottom: 0px;">
+    <div role="link" tabindex="0" aria-label="Open the Pong page" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault(); window.location.href='sites/PongSite.html';}" onclick="window.location.href='sites/PongSite.html'" style="background-color: black; z-index: 1; position: relative; padding-bottom: 0px;">
     <div class = "ccontainer"   style="cursor: pointer; margin-bottom: 0px;">
         <div class = "textright-pong"> 
             <div class = "headerright"> 
@@ -90,7 +92,7 @@
         </div>
         <div class ="imgright" style="z-index: 2;">
             <a href="sites/SpaceInvaders.html" target="_self">
-                <img src="images/Space_Invaders_flyer,_1978.jpg"></img>
+                <img src="images/Space_Invaders_flyer,_1978.jpg" alt="Space Invaders 1978 arcade flyer" loading="lazy" decoding="async">
                </a>
         </div>
         <div class = "textright"style="z-index: 2;">
@@ -123,7 +125,7 @@
     </div>
 
 
-    <div onclick="javascript:window.location.href='sites/DonkeyKong.html' " style="background-color: black; z-index: 1; position: relative; padding-bottom: 0px;">
+    <div role="link" tabindex="0" aria-label="Open the Donkey Kong page" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault(); window.location.href='sites/DonkeyKong.html';}" onclick="window.location.href='sites/DonkeyKong.html'" style="background-color: black; z-index: 1; position: relative; padding-bottom: 0px;">
     <div class = "ccontainer"  style="cursor: pointer; z-index: 2; margin-bottom: 0px;" >
         <div class = "textright-DK"> 
             <div class = "headerright"> 
@@ -147,7 +149,7 @@
         </div>
         <div class ="imgright" style="z-index: 2;">
             <a href="sites/SuperMario.html" target="_self">
-                <img src="images/Super_Mario_Bros._box_out.png"></img>
+                <img src="images/Super_Mario_Bros._box_out.png" alt="Super Mario Bros. box art" loading="lazy" decoding="async">
                </a>
         </div>
         <div class = "textright"style="z-index: 2;">
@@ -175,7 +177,7 @@
         </div>
         <div class ="imgright"style="z-index: 2;">
             <a href="sites/SuperMario3.html" target="_self">
-                <img src="images/SMB31_out.png">
+                <img src="images/SMB31_out.png" alt="Super Mario Bros. 3 box art" loading="lazy" decoding="async">
             </a>
         </div>
         <div class = "textright"style="z-index: 2;">
@@ -214,7 +216,7 @@
         </div>
         <div class ="imgright" style="z-index: 2;">
             <a href="sites/Sonic.html" target="_self">
-                <img src="images/soniccover.jpg"></img>
+                <img src="images/soniccover.jpg" alt="Sonic the Hedgehog cover art" loading="lazy" decoding="async">
                </a>
         </div>
         <div class = "textright"style="z-index: 2; color:white;">
@@ -239,7 +241,7 @@
         </div>
         <div class ="imgright" style="z-index: 2;">
             <a href="sites/ChronoTrigger.html" target="_self">
-                <img src="images/chronotriggercover.jpg">
+                <img src="images/chronotriggercover.jpg" alt="Chrono Trigger cover art" loading="lazy" decoding="async">
             </a>
         </div>
         <div class = "textright" style="z-index: 2; color:white;">
@@ -281,7 +283,7 @@
         </div>
         <div class ="imgright" style="z-index: 2;">
             <a href="sites/VirtuaRacing.html" target="_self">
-                <img src="images/virtua-racing.jpg"></img>
+                <img src="images/virtua-racing.jpg" alt="Virtua Racing arcade game" loading="lazy" decoding="async">
                </a>
         </div>
         <div class = "textright"style="z-index: 2;">
@@ -303,7 +305,7 @@
         </div>
         <div class ="imgright" style="z-index: 2;">
             <a href="sites/VirtuaFighter.html" target="_self">
-                <img src="images/vfc.jpg"></img>
+                <img src="images/vfc.jpg" alt="Virtua Fighter cover art" loading="lazy" decoding="async">
                </a>
         </div>
         <div class = "textright" style="z-index: 2;">
@@ -328,7 +330,7 @@
             </div>
             <div class ="imgright" style="z-index: 2;">
                 <a href="sites/Doom.html" target="_self">
-                    <img src="images/doomcover.png"></img>
+                    <img src="images/doomcover.png" alt="DOOM cover art" loading="lazy" decoding="async">
                    </a>
             </div>
             <div class = "textright"style="z-index: 2;">
@@ -366,7 +368,7 @@
             </div>
             <div class ="imgright" style="z-index: 2;">
                 <a href="sites/FF7.html" target="_self">
-                    <img src="images/ff7cover.jpg"></img>
+                    <img src="images/ff7cover.jpg" alt="Final Fantasy VII cover art" loading="lazy" decoding="async">
                    </a>
             </div>
             <div class = "textright" style="z-index: 2;">
@@ -388,7 +390,7 @@
                 </div>
                 <div class ="imgright" style="z-index: 2;">
                     <a href="sites/silenthill.html" target="_self">
-                        <img src="images/silenthillcover.png"></img>
+                        <img src="images/silenthillcover.png" alt="Silent Hill cover art" loading="lazy" decoding="async">
                        </a>
                 </div>
                 <div class = "textright"style="z-index: 2;">
@@ -410,7 +412,7 @@
                 </div>
                 <div class ="imgright" style="z-index: 2;">
                     <a href="sites/OcarinaOfTime.html" target="_self">
-                        <img src="images/ootcover.jpg" style="width:25vw; height: 25vw;"></img>
+                        <img src="images/ootcover.jpg" style="width:25vw; height: 25vw;" alt="The Legend of Zelda: Ocarina of Time cover art" loading="lazy" decoding="async">
                        </a>
                 </div>
                 <div class = "textright" style="z-index: 2;">
@@ -454,7 +456,7 @@
                     </div>
                     <div class ="imgright" style="z-index: 2;">
                         <a href="sites/KH.html" target="_self">
-                            <img src="images/kh1cover.jpg"></img>
+                            <img src="images/kh1cover.jpg" alt="Kingdom Hearts cover art" loading="lazy" decoding="async">
                            </a>
                     </div>
                     <div class = "textright"style="z-index: 2; color:white;">
@@ -477,7 +479,7 @@
                     </div>
                     <div class ="imgright" style="z-index: 2;">
                         <a href="sites/Tekken5.html" target="_self">
-                            <img src="images/tekken5cover.jpg"></img>
+                            <img src="images/tekken5cover.jpg" alt="Tekken 5 cover art" loading="lazy" decoding="async">
                            </a>
                     </div>
                     <div class = "textright" style="z-index: 2;">
@@ -499,7 +501,7 @@
                         </div>
                         <div class ="imgright" style="z-index: 2;">
                             <a href="sites/Halo.html" target="_self">
-                                <img src="images/haloce.jpg"></img>
+                                <img src="images/haloce.jpg" alt="Halo: Combat Evolved cover art" loading="lazy" decoding="async">
                                </a>
                         </div>
                         <div class = "textright"style="z-index: 2; color: black;">
@@ -531,7 +533,7 @@
                     </div>
                     <div class ="imgright" style="z-index: 2;">
                         <a href="sites/gta4.html" target="_self">
-                            <img src="images/gta4cover.jpg"></img>
+                            <img src="images/gta4cover.jpg" alt="Grand Theft Auto IV cover art" loading="lazy" decoding="async">
                            </a>
                     </div>
                     <div class = "textright" style="z-index: 2;">
@@ -554,7 +556,7 @@
                     </div>
                     <div class ="imgright" style="z-index: 2;">
                         <a href="sites/gta5.html" target="_self">
-                            <img src="images/gta5cover.jpeg"></img>
+                            <img src="images/gta5cover.jpeg" alt="Grand Theft Auto V cover art" loading="lazy" decoding="async">
                            </a>
                     </div>
                     <div class = "textright" style="z-index: 2;">
@@ -577,7 +579,7 @@
                         </div>
                         <div class ="imgright" style="z-index: 2;">
                             <a href="sites/wiisports.html" target="_self">
-                                <img src="images/wiisportscover.jpeg"></img>
+                                <img src="images/wiisportscover.jpeg" alt="Wii Sports cover art" loading="lazy" decoding="async">
                                </a>
                         </div>
                         <div class = "textright" style="z-index: 2;">
@@ -610,7 +612,7 @@
                             </div>
                             <div class ="imgright" style="z-index: 2;">
                                 <a href="sites/castlevania.html" target="_self">
-                                    <img src="images/castelvania.jpeg"></img>
+                                    <img src="images/castelvania.jpeg" alt="Castlevania: Aria of Sorrow cover art" loading="lazy" decoding="async">
                                    </a>
                             </div>
                             <div class = "textright" style="z-index: 2;">
@@ -632,7 +634,7 @@
                         </div>
                         <div class ="imgright" style="z-index: 2;">
                             <a href="sites/twewy.html" target="_self">
-                                <img src="images/twewy.jpg"></img>
+                                <img src="images/twewy.jpg" alt="The World Ends with You cover art" loading="lazy" decoding="async">
                                </a>
                         </div>
                         <div class = "textright" style="z-index: 2;">
@@ -654,7 +656,7 @@
                             </div>
                             <div class ="imgright" style="z-index: 2;">
                                 <a href="sites/KHbbs.html" target="_self">
-                                    <img src="images/khbbbcover.jpg"></img>
+                                    <img src="images/khbbbcover.jpg" alt="Kingdom Hearts Birth by Sleep cover art" loading="lazy" decoding="async">
                                    </a>
                             </div>
                             <div class = "textright" style="z-index: 2;">
@@ -692,7 +694,7 @@
                             </div>
                             <div class ="imgright" style="z-index: 2;">
                                 <a href="sites/rdr2.html" target="_self">
-                                    <img src="images/rdr2cover.jpg"></img>
+                                    <img src="images/rdr2cover.jpg" alt="Red Dead Redemption 2 cover art" loading="lazy" decoding="async">
                                    </a>
                             </div>
                             <div class = "textright" style="z-index: 2;">
@@ -734,7 +736,7 @@
                             </div>
                             <div class ="imgright" style="z-index: 2;">
                                 <a href="sites/cbp.html" target="_self">
-                                    <img src="images/cbpcover.jpg"></img>
+                                    <img src="images/cbpcover.jpg" alt="Cyberpunk 2077 cover art" loading="lazy" decoding="async">
                                    </a>
                             </div>
                             <div class = "textright" style="z-index: 2;">
@@ -752,94 +754,83 @@
                                 <h2 style="border-bottom: 5px solid black; margin: 0px;">The evolution of graphics in Tekken</h2>
                             </div>
 
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken1paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; max-width: 355px; max-height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken1paul.jpg"  alt="Paul Phoenix in the original Tekken" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken</h1>
                                     <p>1994-1995, Arcade and Playstation</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken2paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; max-width: 355px; max-height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken2paul.jpg"  alt="Paul Phoenix in Tekken 2" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken 2</h1>
                                     <p>1995-1996, Arcade and Playstation</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken3paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; max-width: 355px; max-height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken3paul.jpg"  alt="Paul Phoenix in Tekken 3" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken 3</h1>
                                     <p>1997-1998, Arcade and Playstation</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tttpaul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; width: 355px; height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tttpaul.jpg"  alt="Paul Phoenix in Tekken Tag Tournament" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken Tag Tournament</h1>
                                     <p>1999-2000, Arcade and Playstation 2</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken4paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; width: 355px; height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken4paul.jpg"  alt="Paul Phoenix in Tekken 4" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken 4</h1>
                                     <p>2001-2002, Arcade and Playstation 2</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken5paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; max-width: 355px; max-height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken5paul.jpg"  alt="Paul Phoenix in Tekken 5" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken 5</h1>
                                     <p>2004-2005, Arcade and Playstation 2</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken6paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; max-width: 355px; max-height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken6paul.jpg"  alt="Paul Phoenix in Tekken 6" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken 6</h1>
                                     <p>2007-2009, Arcade, Playstation 3 and Xbox 360</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/ttt2paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; width: 355px; height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/ttt2paul.jpg"  alt="Paul Phoenix in Tekken Tag Tournament 2" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken Tag Tournament 2</h1>
                                     <p>2011-2012, Arcade, Playstation 3, Xbox 360 and Wii U</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken7paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; max-width: 355px; max-height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken7paul.jpg"  alt="Paul Phoenix in Tekken 7" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken 7</h1>
                                     <p>2015-2017, Arcade, Playstation 4, Xbox One and PC</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken8paul.jpg" style="flex-shrink:1; min-width:200px; min-height:250px; max-width: 355px; max-height: 550px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken8paul.jpg"  alt="Paul Phoenix in Tekken 8" loading="lazy" decoding="async">
                                 <div class="textMain">
                                     <h1>Tekken 8</h1>
                                     <p>2024, PC, Playstation 5 and Xbox Series X/S</p>
                                 </div>
                             </div>
-                            <div style="display:flex; background-color: white;">
-                                <img src="images/tekken8paul2.png" style="flex-shrink:1; min-width: 250px; min-height: 250px;">
+                            <div class="tekken-row" style="display:flex; background-color: white;">
+                                <img src="images/tekken8paul2.png"  alt="Close-up of Paul Phoenix in Tekken 8" loading="lazy" decoding="async">
                                 <p style="font-size: 2vw; max-width: 400px; max-height: 400px;">A close-up shot of Paul Phoenix in Tekken 8 where even his wrinkles are visible.</p>
                             </div>
 
     <script src="myjavascript.js"></script>
 
-    <script>
-        function test1() { window.location.href="#beginning"; setTimeout (location.reload(),500); }
-        function test2() { window.location.href="#8bit"; setTimeout (location.reload(),500); }
-        function test3() { window.location.href="#16bit"; setTimeout (location.reload(),500); }
-        function test4() { window.location.href="#3Dgrap"; setTimeout (location.reload(),500); }
-        function test5() { window.location.href="#32bit"; setTimeout (location.reload(),500); }
-        function test6() { window.location.href="#2000s"; setTimeout (location.reload(),500); }
-        function test7() { window.location.href="#2010s"; setTimeout (location.reload(),500); }
-        function test8() { window.location.href="#2020s"; setTimeout (location.reload(),500); }
-        function test9() { window.location.href="#tekkenev"; setTimeout (location.reload(),500); }
-    </script>
 
 </body>
 </html>
