@@ -3,31 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1F3438">
     <title>Quiz</title>
     <link rel="stylesheet" href="../style.css">
-    
 </head>
-<body style="position: fixed; width: 100%; height: 100%;">
-    
- <div class= "header">
-    <a href="../index.html" target="_self">Home</a>
-    <a href="Quiz.html" target="_self">Quiz</a>
-</div>
-    
-    <div class="app">
+<body>
+    <div class="transition transition-2 is-active" aria-hidden="true"></div>
+
+    <nav class="header" aria-label="Main navigation">
+        <a href="../index.html" target="_self">Home</a>
+        <a href="Quiz.html" target="_self" aria-current="page">Quiz</a>
+    </nav>
+
+    <main class="app">
         <h1>Video game graphics history</h1>
         <div class="quiz">
+            <p id="quiz-progress" aria-live="polite">Question 1 of 10</p>
             <h2 id="question">Question</h2>
-            <div id="answer-buttons">
-                <button class ="appbtn">Answer 1</button>
-                <button class ="appbtn">Answer 2</button>
-                <button class ="appbtn">Answer 3</button>
-                <button class ="appbtn">Answer 4</button>
+            <div id="answer-buttons" role="group" aria-labelledby="question">
+                <!-- The answers are added by quizscript.js. -->
             </div>
-            <button id ="next-btn">Next</button>
+            <p id="quiz-feedback" aria-live="polite"></p>
+            <button id="next-btn" type="button" hidden>Next</button>
         </div>
-    </div> 
-    <script src="../quizscript.js"></script>
-    
+    </main>
+
+    <script src="../myjavascript.js" defer></script>
+    <script src="../quizscript.js" defer></script>
 </body>
 </html>
