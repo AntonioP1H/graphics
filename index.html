@@ -125,21 +125,21 @@
     </div>
 
 
-    <div role="link" tabindex="0" aria-label="Open the Donkey Kong page" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault(); window.location.href='sites/DonkeyKong.html';}" onclick="window.location.href='sites/DonkeyKong.html'" style="background-color: black; z-index: 1; position: relative; padding-bottom: 0px;">
-    <div class = "ccontainer"  style="cursor: pointer; z-index: 2; margin-bottom: 0px;" >
-        <div class = "textright-DK"> 
-            <div class = "headerright"> 
-                <h2 style="color: white;">Donkey Kong</h2>
+    <div class="donkey-kong-link" role="link" tabindex="0" aria-label="Open the Donkey Kong page" onkeydown="if(event.key === 'Enter' || event.key === ' '){event.preventDefault(); window.location.href='sites/DonkeyKong.html';}" onclick="window.location.href='sites/DonkeyKong.html'">
+        <div class="ccontainer donkey-kong-container">
+            <div class="textright-DK">
+                <div class="headerright">
+                    <h2 style="color: white;">Donkey Kong</h2>
+                </div>
+                <div class="pright">
+                    <p style="color: white;">Donkey Kong is a 1981 arcade video game developed and published by Nintendo. As Mario, the player runs and jumps on
+                    platforms and climbs ladders to ascend a construction site and rescue Pauline from a giant gorilla, Donkey Kong. It is the first game in the Donkey
+                    Kong series as well as Mario's first appearance in a video game.
+                    </p>
+                </div>
             </div>
-            <div class = "pright">
-                <p style="color: white; padding-left: 5vw; padding-right: 5vw; font-size: 3vw;">Donkey Kong is a 1981 arcade video game developed and published by Nintendo. As Mario, the player runs and jumps on 
-                platforms and climbs ladders to ascend a construction site and rescue Pauline from a giant gorilla, Donkey Kong. It is the first game in the Donkey 
-                Kong series as well as Mario's first appearance in a video game. 
-                </p>
-        </div>
         </div>
     </div>
-</div>
 
     <div class = "lcontainer mario-wave-section" style="position: relative; background-color: #001112;">
         <div class="custom-shape-divider-bottom-1713284723">
@@ -442,11 +442,16 @@
                     </div>
                 </div>
 
-                <div class="textMain" style="background-color: white;">
+                <section class="textMain homepage-text-section homepage-text-section--navy-wave" style="background-color: white;">
                     <p>
                         Sony released the PlayStation 2 (PS2) in 2000, the first console to support the new DVD format and with capabilities of playing back DVD movie disks and CD audio disks, as well as playing PlayStation games in a backward compatible mode alongside PS2 games. Nintendo followed the Nintendo 64 with the GameCube in 2001, its first console to use optical discs, though specially formatted for the system. However, a new player entered the console picture at this point, Microsoft with its first Xbox console, also released in 2001. Microsoft had feared that Sony's PS2 would become a central point of electronic entertainment in the living room and squeeze out the PC in the home, and after having recently developing the DirectX set of libraries to standardize game hardware interfaces for Windows-based computers, used this same approach to create the Xbox.
                     </p>
-                </div>
+                    <div class="custom-shape-divider-bottom-1713284723 homepage-section-wave" aria-hidden="true">
+                        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" style="fill:#081541;" class="shape-fill"></path>
+                        </svg>
+                    </div>
+                </section>
 
                 <div class = "lcontainer" style="position: relative; background-color: #081541;">
                     <div class="custom-shape-divider-bottom-1713284723">
@@ -519,11 +524,11 @@
 
 
 
-                <div class="textMain" style="background-color: white;">
+                <section class="textMain homepage-text-section" style="background-color: white;">
                     <p>
                         By the mid-2000s, only Sony, Nintendo, and Microsoft were considered major players in the console hardware space. All three introduced their next generation of hardware between 2005 and 2006, starting with Microsoft's Xbox 360 in 2005 and Sony's PlayStation 3 (PS3) in 2006, followed by Nintendo's Wii later that year. The Xbox 360 and PS3 showed a convergence with personal computer hardware: both consoles shipped with support for high-definition graphics, higher-density optical media like Blu-rays, internal hard drives for storage of games, and had built-in Internet connectivity. Microsoft and Sony also had developed online digital services, Xbox Live and PlayStation Network that helped players connect to friends online, matchmake for online games, and purchase new games and content from online stores. In contrast, the Wii was designed as part of a new blue ocean strategy by Nintendo after poor sales of the GameCube. Instead of trying to compete feature for feature with Microsoft and Sony, Nintendo designed the Wii to be a console for innovative gameplay rather than high performance, and created the Wii Remote, a motion detection-based controller. Gameplay designed around the Wii Remote provided instant hits, such as Wii Sports, Wii Sports Resort, and Wii Fit, and the Wii became one of the fastest selling consoles in its few years. The success of the Wii's motion controls partially led to Microsoft and Sony to develop their own motion-sensing control systems, the Kinect and the PlayStation Move. 
                     </p>
-                </div>
+                </section>
 
                 <div class = "rcontainer" style="position: relative; background-color: white;">
                     <div class="custom-shape-divider-bottom-1713284723">
@@ -593,16 +598,16 @@
                         </div>
                     </div>
 
-                        <div class="textMain" style="position: relative;">
-                            <div class="custom-shape-divider-bottom-1713284723">
-                                <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
-                                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" style= "fill:gray; "class="shape-fill"></path>
-                                </svg>
-                            </div>
-                            <p style="position:relative; z-index: 2;">
+                        <section class="textMain homepage-text-section homepage-text-section--gray-wave" style="background-color: white;">
+                            <p>
                                 Nintendo still dominated the handheld games market during this period. The Game Boy Advance, released in 2001, maintained Nintendo's market position with a high-resolution, full-color LCD screen and 32-bit processor allowing ports of SNES games and simpler companions to N64 and GameCube games. The next two major handhelds, the Nintendo DS and Sony's PlayStation Portable (PSP) within a month of each other in 2004. While the PSP boasted superior graphics and power, following a trend established since the mid-1980s, Nintendo gambled on a lower-power design but featuring a novel control interface. The DS's two screens, with one being a touch-sensitive screen, proved extremely popular with consumers, especially young children and middle-aged gamers, who were drawn to the device by Nintendo's Nintendogs and Brain Age series respectively, as well as introducing localized Japanese visual novel-type games such as the Ace Attorney and Professor Layton series to the Western regions. The PSP attracted a significant portion of veteran gamers in North America and was very popular in Japan; its ad-hoc networking capabilities worked well within the urban Japanese setting, which directly contributed to spurring the popularity of Capcom's Monster Hunter series.                            
                             </p>
-                        </div>
+                            <div class="custom-shape-divider-bottom-1713284723 homepage-section-wave" aria-hidden="true">
+                                <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" style="fill:gray;" class="shape-fill"></path>
+                                </svg>
+                            </div>
+                        </section>
 
                     <div class = "lcontainer" style="position: relative; background-color: gray;">
                             <div class="custom-shape-divider-bottom-1713284723">

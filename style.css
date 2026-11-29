@@ -1316,3 +1316,173 @@ body:not(.article-page) .textMain {
         font-size: clamp(1.45rem, 5vw, 1.9rem) !important;
     }
 }
+
+
+/* ============================================================
+   Homepage text bands
+   Use the same compact spacing as the working 3D Graphics section.
+   Waves sit on the bottom edge of the white band and meet the next
+   section directly, instead of floating above it.
+   ============================================================ */
+body:not(.article-page) .homepage-text-section {
+    position: relative;
+    display: block;
+    isolation: isolate;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: clamp(16px, 3vw, 36px);
+    text-align: left;
+}
+
+body:not(.article-page) .homepage-text-section > p {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+/* The PS2 text band flows into the dark-blue Kingdom Hearts section;
+   the handheld band flows into the gray section below it. */
+body:not(.article-page) .homepage-text-section--navy-wave,
+body:not(.article-page) .homepage-text-section--gray-wave {
+    overflow: hidden;
+    padding-bottom: clamp(52px, 4.5vw, 66px);
+}
+
+body:not(.article-page) .homepage-section-wave {
+    position: absolute;
+    z-index: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: clamp(38px, 4vw, 58px);
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+    pointer-events: none;
+}
+
+body:not(.article-page) .homepage-section-wave svg {
+    display: block;
+    width: calc(102% + 1.3px);
+    height: 100%;
+}
+
+/* Donkey Kong keeps its full-width background image and no longer shrinks
+   to the intrinsic width of its text. */
+body:not(.article-page) .donkey-kong-link {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #080808;
+    cursor: pointer;
+}
+
+body:not(.article-page) .donkey-kong-link:focus-visible {
+    outline: 3px solid #ffd166;
+    outline-offset: -3px;
+}
+
+body:not(.article-page) .donkey-kong-link .donkey-kong-container {
+    display: flex;
+    width: 100%;
+    max-width: none;
+    min-height: clamp(270px, 30vw, 390px);
+    margin: 0;
+    padding: 0;
+}
+
+body:not(.article-page) .donkey-kong-link .textright-DK {
+    display: flex;
+    flex: 1 1 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: inherit;
+    margin: 0;
+    padding: clamp(30px, 5vw, 64px) clamp(18px, 4vw, 56px);
+    background-image:
+        linear-gradient(90deg, rgb(0 0 0 / 68%), rgb(0 0 0 / 36%)),
+        url("./images/dkbg2.jpg");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+}
+
+body:not(.article-page) .donkey-kong-link .textright-DK .headerright {
+    width: 100%;
+    margin: 0 0 12px;
+}
+
+body:not(.article-page) .donkey-kong-link .textright-DK .pright {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+body:not(.article-page) .donkey-kong-link .textright-DK .pright p {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 !important;
+    color: #fff;
+    font-size: clamp(1.05rem, 1.7vw, 1.35rem) !important;
+    line-height: 1.75;
+    text-shadow: 0 2px 7px rgb(0 0 0 / 75%);
+}
+
+@media (max-width: 800px) {
+    body:not(.article-page) .homepage-text-section {
+        padding: 20px 18px;
+    }
+
+    body:not(.article-page) .homepage-text-section--navy-wave,
+    body:not(.article-page) .homepage-text-section--gray-wave {
+        padding-bottom: 52px;
+    }
+
+    body:not(.article-page) .homepage-section-wave {
+        height: 42px;
+    }
+
+    body:not(.article-page) .donkey-kong-link .donkey-kong-container {
+        min-height: 270px;
+        padding: 0;
+    }
+
+    body:not(.article-page) .donkey-kong-link .textright-DK {
+        padding: 34px 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    body:not(.article-page) .homepage-text-section {
+        padding: 16px 14px;
+    }
+
+    body:not(.article-page) .homepage-text-section--navy-wave,
+    body:not(.article-page) .homepage-text-section--gray-wave {
+        padding-bottom: 46px;
+    }
+
+    body:not(.article-page) .homepage-section-wave {
+        height: 36px;
+    }
+
+    body:not(.article-page) .donkey-kong-link .donkey-kong-container {
+        min-height: 250px;
+        padding: 0;
+    }
+
+    body:not(.article-page) .donkey-kong-link .textright-DK {
+        padding: 30px 16px;
+    }
+}
