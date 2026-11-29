@@ -429,6 +429,12 @@ a {
     background: rgb(255 255 255 / 16%);
 }
 
+/* Keep the two Mario sections touching so the page's blue background cannot
+   show through as a thin stripe between the yellow wave and the next section. */
+.mario-wave-section {
+    margin-bottom: 0;
+}
+
 .custom-shape-divider-bottom-1713284723 {
     position: absolute;
     bottom: 0;
@@ -675,5 +681,638 @@ html {
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
+    }
+}
+
+
+/* ============================================================
+   Whole-site polish: smoother section flow, clearer text and
+   smaller images on phones. Original page classes are retained.
+   ============================================================ */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+}
+
+body {
+    line-height: 1.65;
+}
+
+/* Sections now meet cleanly, so the body background cannot show
+   through as thin unwanted stripes between colored sections. */
+.rcontainer,
+.lcontainer,
+.ccontainer {
+    margin-bottom: 0 !important;
+    max-height: none;
+}
+
+#backgroundMain {
+    height: clamp(220px, 40vw, 520px);
+    min-height: 0;
+    object-position: center;
+}
+
+.header {
+    min-height: 50px;
+    gap: 18px;
+}
+
+.header a {
+    padding: 5px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.header a:hover,
+.header a:focus-visible {
+    background: rgb(255 255 255 / 12%);
+    outline: none;
+}
+
+.headerright {
+    line-height: 1.2;
+}
+
+.headerright h2,
+.subTitle h3 {
+    text-wrap: balance;
+}
+
+.pright,
+.textMain {
+    font-size: clamp(1.05rem, 1.35vw, 1.25rem) !important;
+    line-height: 1.75;
+}
+
+.textMain {
+    max-width: 1240px;
+}
+
+.imgright,
+.imgrightab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.imgright a {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.imgright img,
+.imgrightab > img {
+    width: min(100%, 420px) !important;
+    max-width: 100%;
+    max-height: 430px;
+    height: auto !important;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 16%);
+}
+
+.imgrightab > p {
+    width: min(100%, 420px);
+    margin: 10px auto 0;
+    padding: 0 4px;
+    font-size: 0.95rem !important;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.subTitle {
+    margin: 34px auto 18px;
+    padding: 0 18px;
+}
+
+.subTitle h3 {
+    display: inline-block;
+    max-width: min(100%, 1100px);
+    margin: 0 auto;
+    padding: 0 10px 10px;
+    font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+    line-height: 1.25;
+}
+
+.gallery {
+    width: min(100% - 28px, 1280px);
+    margin: 18px auto 44px;
+    padding: clamp(12px, 2vw, 22px);
+    gap: clamp(12px, 2vw, 20px);
+    background: rgb(255 255 255 / 88%);
+    border: 1px solid rgb(31 52 56 / 10%);
+    border-radius: 16px;
+    box-shadow: 0 8px 26px rgb(0 0 0 / 10%);
+}
+
+.galleryimg {
+    padding: 8px;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e1e7e9;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgb(0 0 0 / 8%);
+}
+
+.galleryimg > img {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: #101820;
+    border-radius: 8px;
+}
+
+/* Game/article pages share one clearer title and information layout. */
+.article-page #backgroundMain {
+    height: clamp(230px, 36vw, 470px);
+    min-height: 0;
+    object-fit: cover;
+}
+
+.article-page #backgroundMain + .headerright {
+    position: relative;
+    z-index: 2;
+    width: min(calc(100% - 32px), 1160px);
+    margin: -46px auto 16px;
+    padding: 18px clamp(16px, 3vw, 32px) 16px;
+    background: rgb(255 255 255 / 97%);
+    color: #1f3438;
+    border: 1px solid rgb(31 52 56 / 10%);
+    border-radius: 14px;
+    box-shadow: 0 10px 28px rgb(0 0 0 / 18%);
+}
+
+.article-page #backgroundMain + .headerright h2 {
+    margin: 0;
+    color: #1f3438 !important;
+    font-size: clamp(1.65rem, 3.2vw, 2.7rem);
+    line-height: 1.18;
+}
+
+.article-page #backgroundMain + .headerright + ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: min(calc(100% - 32px), 1160px);
+    margin: 0 auto 22px;
+    padding: 10px 0 !important;
+    list-style: none;
+    color: #1f3438 !important;
+    font-size: 0.98rem !important;
+}
+
+.article-page #backgroundMain + .headerright + ul li {
+    padding: 7px 12px;
+    background: #edf2f4;
+    border: 1px solid #dce5e8;
+    border-radius: 8px;
+    line-height: 1.4;
+}
+
+.article-page > ul + p.textMain {
+    width: min(calc(100% - 32px), 1160px);
+    margin: 0 auto 30px;
+    padding: clamp(18px, 2.8vw, 30px);
+    background: rgb(255 255 255 / 95%);
+    color: #263238 !important;
+    border-left: 5px solid #1f3438;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgb(0 0 0 / 9%);
+}
+
+.article-page .rcontainer,
+.article-page .lcontainer,
+.article-page .ccontainer {
+    padding-top: clamp(22px, 3.5vw, 42px);
+    padding-bottom: clamp(22px, 3.5vw, 42px);
+}
+
+.article-page .textright {
+    max-width: 1080px;
+}
+
+.article-page .pright,
+.article-page .textMain {
+    font-size: clamp(1.05rem, 1.3vw, 1.22rem) !important;
+    line-height: 1.78;
+}
+
+.article-page .textMain {
+    width: min(100%, 1240px);
+}
+
+.article-page .subTitle h3 {
+    color: inherit;
+}
+
+.article-page .gallery {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+
+/* Make the Tekken comparison a proper visual timeline instead of a
+   long stack of unstyled image/text rows. */
+.tekken-evolution {
+    position: relative;
+    padding: clamp(32px, 5vw, 68px) clamp(16px, 4vw, 48px);
+    overflow: hidden;
+    color: #f7f9fa;
+    background:
+        radial-gradient(circle at 90% 8%, rgb(23 157 255 / 22%), transparent 28%),
+        linear-gradient(135deg, #101820 0%, #1f3438 55%, #14212d 100%);
+}
+
+.tekken-evolution::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, #fdff03, #179dff, #fdff03);
+    content: "";
+}
+
+.tekken-heading {
+    position: relative;
+    width: min(100%, 1120px);
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.tekken-kicker {
+    margin: 0 0 9px;
+    color: #fdff03;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+}
+
+.tekken-heading h2 {
+    margin: 0;
+    padding-bottom: 13px;
+    border-bottom: 2px solid rgb(253 255 3 / 75%);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    line-height: 1.15;
+    text-wrap: balance;
+}
+
+.tekken-heading > p:last-child {
+    margin: 13px 0 0;
+    color: #cbd5dc;
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
+}
+
+.tekken-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    width: min(100%, 1120px);
+    margin: 0 auto;
+}
+
+.tekken-card {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    gap: 16px;
+    padding: 13px;
+    color: #17232b;
+    background: #f5f7f8;
+    border: 1px solid rgb(255 255 255 / 18%);
+    border-radius: 13px;
+    box-shadow: 0 8px 22px rgb(0 0 0 / 18%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tekken-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgb(0 0 0 / 27%);
+}
+
+.tekken-image {
+    display: grid;
+    flex: 0 0 132px;
+    place-items: center;
+    height: 116px;
+    overflow: hidden;
+    background: #111a22;
+    border-radius: 9px;
+}
+
+.tekken-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.tekken-details {
+    min-width: 0;
+}
+
+.tekken-index {
+    display: inline-block;
+    margin-bottom: 5px;
+    color: #657681;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.tekken-details h3 {
+    margin: 0 0 5px;
+    color: #17232b;
+    font-size: clamp(1.05rem, 1.7vw, 1.3rem);
+    line-height: 1.2;
+}
+
+.tekken-details p {
+    margin: 0;
+    color: #45545e;
+    font-size: 0.94rem;
+    line-height: 1.5;
+}
+
+.tekken-feature {
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 3vw, 34px);
+    width: min(100%, 1120px);
+    margin: 24px auto 0;
+    padding: clamp(14px, 2.2vw, 22px);
+    background: rgb(255 255 255 / 9%);
+    border: 1px solid rgb(255 255 255 / 18%);
+    border-radius: 15px;
+}
+
+.tekken-feature img {
+    display: block;
+    flex: 0 1 300px;
+    width: min(42%, 300px);
+    max-height: 230px;
+    object-fit: contain;
+    background: #0c131a;
+    border-radius: 10px;
+}
+
+.tekken-feature h3 {
+    margin: 3px 0 8px;
+    color: #fff;
+    font-size: clamp(1.25rem, 2.4vw, 1.8rem);
+}
+
+.tekken-feature p:last-child {
+    margin: 0;
+    color: #d3dde3;
+    font-size: clamp(1rem, 1.4vw, 1.15rem);
+    line-height: 1.65;
+}
+
+/* Tablets and phones */
+@media (max-width: 800px) {
+    #backgroundMain {
+        height: clamp(190px, 48vw, 310px);
+    }
+
+    .rcontainer,
+    .lcontainer,
+    .ccontainer {
+        gap: 16px;
+        padding: 22px 18px;
+    }
+
+    .pright,
+    .textMain,
+    .article-page .pright,
+    .article-page .textMain {
+        font-size: 1.1rem !important;
+        line-height: 1.72;
+    }
+
+    .headerright {
+        font-size: 1.5rem;
+    }
+
+    .imgright,
+    .imgrightab {
+        width: 100%;
+        max-width: 100%;
+        padding: 8px 4px;
+    }
+
+    .imgright img,
+    .imgrightab > img {
+        width: min(100%, 285px) !important;
+        max-width: 285px;
+        max-height: 245px;
+    }
+
+    .imgrightab > p {
+        width: min(100%, 300px);
+        font-size: 0.96rem !important;
+    }
+
+    .article-page #backgroundMain {
+        height: clamp(190px, 48vw, 300px);
+    }
+
+    .article-page #backgroundMain + .headerright {
+        margin-top: -30px;
+    }
+
+    .article-page #backgroundMain + .headerright + ul {
+        justify-content: flex-start;
+    }
+
+    .article-page .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+    }
+
+    .custom-shape-divider-bottom-1713284723 svg,
+    .custom-shape-divider-top-1713286209 svg {
+        height: 92px;
+    }
+
+    .tekken-grid {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
+
+    .tekken-image {
+        flex-basis: 118px;
+        height: 104px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 46px;
+    }
+
+    .header {
+        min-height: 46px;
+        padding: 6px 8px;
+    }
+
+    .header a {
+        padding: 5px 10px;
+        font-size: 0.98rem;
+    }
+
+    #backgroundMain {
+        height: 205px;
+    }
+
+    .rcontainer,
+    .lcontainer,
+    .ccontainer {
+        gap: 13px;
+        padding: 20px 14px;
+    }
+
+    .pright,
+    .textMain,
+    .article-page .pright,
+    .article-page .textMain {
+        font-size: 1.1rem !important;
+        line-height: 1.72;
+    }
+
+    .headerright {
+        margin: 8px 8px 14px;
+        font-size: 1.35rem;
+    }
+
+    .article-page #backgroundMain {
+        height: 205px;
+    }
+
+    .article-page #backgroundMain + .headerright {
+        width: calc(100% - 22px);
+        margin-top: -22px;
+        padding: 15px 14px 13px;
+    }
+
+    .article-page #backgroundMain + .headerright h2 {
+        font-size: 1.6rem;
+    }
+
+    .article-page #backgroundMain + .headerright + ul {
+        width: calc(100% - 24px);
+        gap: 7px;
+        font-size: 0.94rem !important;
+    }
+
+    .article-page #backgroundMain + .headerright + ul li {
+        padding: 7px 9px;
+    }
+
+    .article-page > ul + p.textMain {
+        width: calc(100% - 24px);
+        padding: 17px;
+    }
+
+    .imgright img,
+    .imgrightab > img {
+        width: min(100%, 260px) !important;
+        max-width: 260px;
+        max-height: 220px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        width: calc(100% - 24px);
+        padding: 12px;
+    }
+
+    .galleryimg {
+        width: min(100%, 340px);
+        margin: 0 auto;
+    }
+
+    .galleryimg > img {
+        max-height: 230px;
+    }
+
+    .custom-shape-divider-bottom-1713284723 svg,
+    .custom-shape-divider-top-1713286209 svg {
+        height: 64px;
+    }
+
+    .tekken-evolution {
+        padding: 32px 13px;
+    }
+
+    .tekken-heading {
+        margin-bottom: 22px;
+    }
+
+    .tekken-card {
+        gap: 11px;
+        padding: 10px;
+    }
+
+    .tekken-image {
+        flex-basis: 100px;
+        height: 92px;
+    }
+
+    .tekken-details h3 {
+        font-size: 1.05rem;
+    }
+
+    .tekken-details p {
+        font-size: 0.88rem;
+    }
+
+    .tekken-feature {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .tekken-feature img {
+        width: min(100%, 250px);
+        max-height: 190px;
+        margin: 0 auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .tekken-card {
+        transition: none;
+    }
+}
+
+/* Keep inline-sized paragraphs readable too (several original sections
+   set font sizes directly on their paragraph tags). */
+.pright p,
+.textMain p {
+    font-size: inherit !important;
+}
+
+body:not(.article-page) .textMain {
+    margin-bottom: 0;
+}
+
+.headerright h2 {
+    font-size: clamp(1.5rem, 3vw, 2.45rem) !important;
+}
+
+@media (max-width: 800px) {
+    .pright p,
+    .textMain p {
+        font-size: inherit !important;
+    }
+
+    .headerright h2 {
+        font-size: clamp(1.45rem, 5vw, 1.9rem) !important;
     }
 }
