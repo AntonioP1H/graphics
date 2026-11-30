@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#1F3438">
-    <title>Quiz</title>
+    <meta name="description" content="Test your knowledge about the history of video game graphics, consoles and classic games.">
+    <title>Quiz - Video Game Graphics History</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -15,17 +16,56 @@
         <a href="Quiz.html" target="_self" aria-current="page">Quiz</a>
     </nav>
 
-    <main class="app">
+    <main class="app quiz-app">
+        <p class="quiz-kicker">TEST YOUR KNOWLEDGE</p>
         <h1>Video game graphics history</h1>
-        <div class="quiz">
-            <p id="quiz-progress" aria-live="polite">Question 1 of 10</p>
-            <h2 id="question">Question</h2>
-            <div id="answer-buttons" role="group" aria-labelledby="question">
-                <!-- The answers are added by quizscript.js. -->
+        <p class="quiz-intro">Choose your settings and see how much you know about the games, consoles and graphics that shaped the industry.</p>
+
+        <section class="quiz-settings" aria-label="Quiz settings">
+            <label>
+                Difficulty
+                <select id="quiz-difficulty">
+                    <option value="all">All difficulties</option>
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </label>
+            <label>
+                Category
+                <select id="quiz-category">
+                    <option value="all">All categories</option>
+                    <option value="history">Early history</option>
+                    <option value="consoles">Consoles</option>
+                    <option value="graphics">Graphics</option>
+                    <option value="games">Games</option>
+                </select>
+            </label>
+            <label class="quiz-timer-option">
+                <input id="quiz-timed" type="checkbox">
+                Timed mode (20 seconds per question)
+            </label>
+            <div class="quiz-settings-footer">
+                <p id="quiz-best-score" aria-live="polite">Best score: not set</p>
+                <button id="quiz-start-btn" type="button">Start Quiz</button>
             </div>
+        </section>
+
+        <section class="quiz" aria-label="Quiz questions">
+            <div class="quiz-topline">
+                <p id="quiz-progress" aria-live="polite">Choose your settings to begin.</p>
+                <p id="quiz-timer" class="quiz-timer" hidden>20s</p>
+            </div>
+            <div class="quiz-timer-track" aria-hidden="true" hidden><span id="quiz-timer-fill"></span></div>
+            <h2 id="question">Ready?</h2>
+            <div id="answer-buttons" role="group" aria-labelledby="question"></div>
             <p id="quiz-feedback" aria-live="polite"></p>
-            <button id="next-btn" type="button" hidden>Next</button>
-        </div>
+            <div id="quiz-results" class="quiz-results" hidden></div>
+            <div class="quiz-action-row">
+                <button id="next-btn" type="button" hidden>Next</button>
+            </div>
+        </section>
+        <p class="quiz-shortcut-note">Tip: use keys 1–4 to select an answer and Enter to continue.</p>
     </main>
 
     <script src="../myjavascript.js" defer></script>
